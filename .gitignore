@@ -3,6 +3,9 @@ node_modules/
 __pycache__/
 sandbox/
 dist/
+.publish-staging/
 .DS_Store
+.next/
+test/
 *.md
 !README.md

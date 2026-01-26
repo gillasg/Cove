@@ -1,0 +1,29 @@
+{
+  "name": "cove-ai",
+  "version": "0.1.9",
+  "description": "AI coding agent for your terminal",
+  "type": "module",
+  "bin": {
+    "cove": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "ai",
+    "agent",
+    "cli",
+    "coding",
+    "llm",
+    "terminal"
+  ],
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.1.74",
+    "@opentui/react": "^0.1.74",
+    "react": "^19.2.3"
+  }
+}
