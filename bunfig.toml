@@ -1,0 +1,58 @@
+# Bun Configuration File
+# https://bun.sh/docs/runtime/bunfig
+
+[install]
+# Use npm as default registry (can be changed for private registries)
+registry = "https://registry.npmjs.org"
+
+# Cache configuration
+cache = true
+cacheDir = ".bun-cache"
+
+[run]
+# Shell to use for bun run (bun or system)
+shell = "system"
+
+[test]
+# Test configuration for Bun Test
+# Default timeout for tests in milliseconds (5 seconds)
+timeout = 5000
+
+# Coverage reporter: 'text', 'lcov', 'html', or 'json'
+coverage = false
+coverageReporter = "text"
+coverageDir = "coverage"
+
+# Rerun each test to catch flaky tests (disabled by default)
+rerunEach = 0
+
+# Include todo tests (marked with test.todo)
+includeTodo = false
+
+# Randomize test execution order
+randomize = false
+
+# Seed for randomization (number)
+# seed = 12345
+
+# Bail after N failures (0 = don't bail)
+bail = 0
+
+# Loader configuration for different file extensions (not currently used by Bun)
+# This section is for reference only
+
+[target]
+# Target for compilation
+# Valid values: "bun", "node", "browser"
+# Default: "bun"
+target = "bun"
+
+[defines]
+# Define global constants for compilation
+# These are replaced at compile time
+# NODE_ENV = "production"
+
+[loglevel]
+# Logging level: "error", "warn", "info", "debug", "verbose"
+# Default: "info"
+loglevel = "info"

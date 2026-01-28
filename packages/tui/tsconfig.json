@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "jsxImportSource": "@opentui/react",
+    "noEmit": true
+  },
+  "include": ["src/**/*"]
+}

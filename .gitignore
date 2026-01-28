@@ -6,6 +6,10 @@ dist/
 .publish-staging/
 .DS_Store
 .next/
-test/
+coverage/
+# Test directories (excluding test files in src)
+test/movie-tracking-app/
+test/*.md
+!test_suite.md
 *.md
 !README.md

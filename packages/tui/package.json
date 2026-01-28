@@ -1,0 +1,13 @@
+{
+  "name": "@cove/tui",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.tsx",
+  "dependencies": {
+    "@cove/core": "workspace:*",
+    "@opentui/core": "^0.1.74",
+    "@opentui/react": "^0.1.74",
+    "clipboardy": "^5.0.2",
+    "react": "^19.2.3"
+  }
+}

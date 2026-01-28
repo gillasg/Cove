@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "jsx": "react-jsx",
+    "types": ["bun-types", "react", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@cove/core": ["packages/core/src/index.ts"],
+      "@cove/core/*": ["packages/core/src/*"]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+/**
+ * Benchmark type definitions
+ */
+export {};

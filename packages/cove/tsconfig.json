@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "paths": {
+      "@cove/core": ["packages/core/src/index.ts"],
+      "@cove/core/*": ["packages/core/src/*"],
+      "@cove/tui": ["packages/cove/src/tui-shim.d.ts"]
+    }
+  },
+  "include": ["src/**/*"]
+}

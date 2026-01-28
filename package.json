@@ -1,28 +1,24 @@
 {
-  "name": "cove",
-  "version": "0.1.0",
-  "type": "module",
-  "main": "src/index.ts",
-  "bin": {
-    "cove": "src/index.ts"
-  },
+  "name": "cove-monorepo",
+  "private": true,
+  "workspaces": ["packages/*"],
   "scripts": {
-    "start": "bun run src/index.ts",
-    "dev": "bun --watch src/index.ts",
-    "typecheck": "tsc --noEmit"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^0.71.2",
-    "@google/generative-ai": "latest",
-    "ink": "^6.6.0",
-    "ink-text-input": "^6.0.0",
-    "openai": "^6.16.0",
-    "react": "^19.2.3"
+    "dev": "bun run packages/cove/src/index.ts",
+    "start": "bun run packages/cove/src/index.ts",
+    "typecheck": "bun x tsc --noEmit -p packages/core/tsconfig.json",
+    "build": "bun scripts/build.ts",
+    "publish": "bun scripts/publish.ts",
+    "clean": "rm -rf packages/cove/dist",
+    "test": "bun test",
+    "test:unit": "bun test packages/core/src/utils/__tests__ packages/core/src/llm/__tests__ src/shared/__tests__",
+    "test:integration": "bun test packages/core/src/__tests__",
+    "test:all": "bun test",
+    "test:coverage": "bun test --coverage",
+    "test:watch": "bun test --watch",
+    "test:verbose": "bun test --timeout=30000",
+    "test:ci": "bun test --timeout=30000 --bail"
   },
   "devDependencies": {
-    "@types/bun": "^1.3.6",
-    "@types/node": "latest",
-    "@types/react": "^19.2.8",
-    "typescript": "latest"
+    "@types/node": "^22.10.0"
   }
 }
